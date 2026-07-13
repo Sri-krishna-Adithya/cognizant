@@ -1,0 +1,35 @@
+JPA (Java Persistence API)	Hibernate	Spring Data JPA
+
+JPA is a Java specification (JSR 338) for object-relational mapping (ORM).	Hibernate is an ORM framework and one of the implementations of JPA.	Spring Data JPA is a Spring framework module built on top of JPA/Hibernate to simplify database operations.
+
+It defines interfaces and annotations only.	It provides the actual implementation of those interfaces.	It reduces boilerplate code by generating repository implementations automatically.
+
+It does not contain implementation.	It implements JPA and offers additional features beyond JPA.	It internally uses a JPA provider (such as Hibernate) to perform persistence operations.
+
+It is a standard API.	It is a concrete ORM tool.	It is an abstraction layer over JPA/Hibernate.
+
+Relationship
+
+Application
+      │
+      ▼
+Spring Data JPA
+      │
+      ▼
+JPA (Specification)
+      │
+      ▼
+Hibernate (Implementation)
+      │
+      ▼
+Database
+
+JPA → A specification that defines how Java objects should be mapped to database tables.
+
+Hibernate → An ORM framework that implements JPA and performs the actual database operations.
+
+Spring Data JPA → A higher-level abstraction that uses JPA (typically Hibernate) and provides ready-made repository interfaces like JpaRepository, eliminating much of the boilerplate CRUD code.
+
+JPA: A specification for object-relational mapping in Java.
+Hibernate: An ORM framework that implements the JPA specification.
+Spring Data JPA: A Spring module that simplifies JPA/Hibernate by automatically implementing repository methods and reducing boilerplate code.
